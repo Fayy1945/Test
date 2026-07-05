@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator</title>
+</head>
+<style>
+    body{
+        display: flex;
+        justify-content: center;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .container{
+        background-color: rgb(0, 188, 53);
+        text-align: center;
+        width: 300px;
+        padding: 10px;
+        border-radius: 25px;
+        text-align: center;
+        margin: auto;
+    }
+    input{
+        width: 90%;
+        padding: 6px;
+        margin: 6px;
+        text-align: center;
+        border-radius: 8px;
+        border: 1px solid #000000;
+    }
+    button{
+        background-color: rgb(56, 255, 245);
+        border: none;
+        border-radius: 10px;
+        padding: 10px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+    button:hover{
+        background-color: rgb(0, 202, 202);
+    }
+    #hasil{
+        background-color: rgb(68, 215, 200);
+        border-radius: 10px;
+        padding: 30px;
+        display: none;
+    }
+</style>
+<body>
+    <div class="container">
+    <h2>Kalkulator</h2>
+    <label for="angka1">Masukkan Angka Pertama :</label>
+    <input type="number" id="1" placeholder="Masukkan Angka Pertama">
+    <br>
+    <label for="angka2">Masukkan Angka Kedua :</label>
+    <input type="number" id="2" placeholder="Masukkan Angka Kedua">
+    <br>
+    <p id="hasil"></p>
+    <button onclick="Hitung()">Hitung</button>
+    </div>
+    <script>
+        function Hitung(){
+            let A = parseFloat(document.getElementById("1").value);
+            let B = parseFloat(document.getElementById("2").value);
+
+            let H = A+B;
+        
+         let hasil = document.getElementById("hasil");hasil.style.display="block";
+         hasil.innerHTML = "Hasilnya adalah: "+H;
+           
+        }
+    </script>
+</body>
+</html>
